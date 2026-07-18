@@ -1,0 +1,13 @@
+{
+  "name": "Renova Eco 管理",
+  "short_name": "Renova Eco",
+  "description": "个人回收、维修、库存与销售管理",
+  "start_url": "./renova-eco.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#1e7448",
+  "icons": [
+    { "src": "renova-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
